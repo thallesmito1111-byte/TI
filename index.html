@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfólio Nome Aluno</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="bootstrap/bootstrap-icons/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+  </head>
+  
+  <body>
+
+    
+    <!--sidebar-->
+    <aside id="sidebar" class="d-flex flex-column align-itens-center p-3">
+      <!--toglle button for mobile-->
+      <button id="sidebar" class="btn btn-outline-light mb-3 d-md-none">
+        <i class="bi bi-list"></i>
+      </button>
+      <div class="profile-img mb-3">
+    
+      <img src="img/cru.png" alt="Nome do aluno" class="rounded-circle">
+
+      </div>
+
+
+    <h3> tidega </h3>
+    <div class="social-link mb-4 d-flex gap-3">
+      <a href="#" title="=twitter" class="text-white"><i class="bi bi-twitter"></i></a>
+      <a href="#" title="=twitter" class="text-white"><i class="bi bi-facebook"></i></a>
+      <a herf="#" title="=instagram" class="text-white"><i class="bi bi-instagram"></i></a>
+      <a herh="#" title="=skype" class="text-white"><i class="bi bi-skype"></i></a>
+      <a herf="#" title="=linkedin" class="text-white"><i class="bi bi-linkedin"></i></a>
+    </div>
+    
+  <nav class="nav flex-column w-100">
+    <a class="nav-link active" href="home"><i class="bi bi-house-door"></i>Home</a>
+    <a class="nav-link" href="#about"><i class="bi bi-person"></i>About</a>
+    <a class="nav-link" href="#resume"><i class="bi bi-file-earmark-text"></i>Resume</a>
+    <a class="nav-link" href="#portlio"><i class="bi bi-briefcase"></i>Portfolio</a>
+    <a class="nav-link" href="#services"><i class="bi bi-card-list"></i>Services</a>
+    <a class="nav-link" href="#contact"><i class="bi bi-envelope"></i>Contact</a>
+  </nav>
+
+    </aside>
+
+    <!--MAIN CONTENT-->
+    <main id="main-content">
+
+
+
+      <!--Home Section-->
+      <section id="home">
+        <div class="home-text text-center">
+          <h1 class="fw-bold">tidega </h1>
+          <h5>I'm<spam id="typing"></spam></h5>
+        </div>
+      </section>
+
+
+
+      <!-- Other Sections -->
+      <section id="about" class="py-5 fade-in ">
+
+        <div class="container">
+
+          <h2 class="mb-5">About Me</h2>
+
+          <div class="row align-items-center">
+                
+            <div class="col-md-4 text-center">
+              <img src="img/tttt.png" class="img-fluid rounded-circle shadow" width="200">
+            </div>
+
+            <div class="col-md-8">
+              <h4 class="fw-bold">Desenvolvedor Full Stack</h4>
+
+              <p>
+                Desenvolvo aplicações modernas com foco em performance, escalabilidade e integração com APIs.  
+                Tenho experiência prática com JavaScript, Node.js e bancos de dados, criando soluções completas.
+              </p>
+
+              <!-- Skills -->
+              <div class="mt-4">
+
+                <label>JavaScript</label>
+
+                <div class="progress mb-3">
+                  <div class="progress-bar bg-primary" style="width: 85%"></div>
+                </div>
+
+                <label>Node.js</label>
+
+                <div class="progress mb-3">
+                  <div class="progress-bar bg-success" style="width: 75%;"></div>
+                </div>
+                <label>SQL</label>
+                <div class="progress mb-3">
+                  <div class="progress-bar bg-warning" style="width: 70%;"></div>
+                </div>
+              </div>
+
+            </div>   
+
+          </div>
+                    
+        </div>
+
+      </section>
+
+
+
+      <section id="resume" class="py-5 bg-light fade-in">
+        <div class="container">
+          <h2 class="mb-5">Resume</h2>
+
+         <div class="timeline">
+
+          <div class="timeline-item">
+            <h5>Projetos Fullstack</h5>
+            <span>2022 - 2026</span>
+            <p>Apps com autenticação, integração REST e banco de dados.</p>
+          </div>
+          <div class="timeline-item">
+            <h5>Desenvolvedor Freelancer</h5>
+            <span>2022 - 2026</span>
+            <p>Criação de sistemas web, APIs e landing pages.</p>
+          </div>
+          <div class="timeline-item">
+            <h5>Curso de Desenvolvimento Web</h5>
+            <span>2202 - 2026</span>
+            <p>Foco em JS, Node, SQL e arquitetura web.</p>  
+          </div>
+
+        </div>
+      </section>
+
+
+     <section id="portfolio" class="py-5 fade-in">
+
+      <div class="container">
+
+        <h2 class="mb-4 text-center">Portfolio</h2>
+
+        <!-- filtro -->
+        <div class="text-center mb-4">
+
+          <button class="btn btn-outline-primary filter-btn active" data-filter="all">
+            Todos
+          </button>
+
+          <button class="btn btn-outline-primary filter-btn" data-filter="web">
+            Web
+          </button>
+
+          <button class="btn btn-outline-primary filter-btn" data-filter="app">
+            Apps
+          </button>
+
+        </div>
+
+        <div class="row g-4 portfolio-container">
+
+          <!-- item 1 -->
+          <div class="col-md-4 portfolio-item" data-category="web">
+            <div class="card portfolio-card">
+              <img src="img/tidega.png" class="card-img-top" alt="Dashboard">
+              
+              <div class="overlay">
+                <h5>Dashboard</h5>
+                <p>API + gráficos</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- item 2 -->
+          <div class="col-md-4 portfolio-item" data-category="web">
+            <div class="card portfolio-card">
+              <img src="img/cru.png" class="card-img-top" alt="Login System">
+
+              <div class="overlay">
+                <h5>Login System</h5>
+                <p>JWT Auth</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- item 3 -->
+          <div class="col-md-4 portfolio-item" data-category="app">
+            <div class="card portfolio-card">
+              <img src="img/kj.png'" class="card-img-top" alt="Landing Page">
+
+              <div class="overlay">
+                <h5>Landing Page</h5>
+                <p>UI moderno</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+      <section id="services" class="py-5 bg-light fade-in">
+
+        <div class="container">
+
+          <h2 class="mb-5">Services</h2>
+
+          <div class="row g-4">
+
+            <div class="col-md-4">
+              <div class="services-card text-center p-4 shadow-sm">
+                <i class="bi bi-code-slash fs-1 text-primary"></i>
+                <h5 class="mt-3">web development</h5>
+                <p>Criação de sistemas e sites modernos.</p>        
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="Services-card text-center p-4 shadow-sm">
+                <i class="bi bi-phone fs-1 text-primary"></i>
+                <h5 class="mt-3">responsividade</h5>
+                <P>layouts adaptaveis para qualquer dispositvos</P>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="Services-card text-center p-4 shadow-sm">
+                <i class="bi bi-lightbulb fs-1 text-primary"></i>
+                <h5 class="mt-3">UI/UX</h5>
+                <P> experiência de usuario moderna e eficiente.</P>
+              </div>
+            </div>
+          
+          </div>
+
+      </section>
+
+
+    
+      <!-- ========================= -->
+      <!-- CONTACT SECTION -->
+      <!-- ========================= -->
+      
+      <section id="contact" class="py-5 fade-in">
+
+          <div class="container">
+
+              <h2 class="mb-5 text-center">
+                  Contato
+              </h2>
+
+              <div class="row g-4 align-items-stretch">
+
+                  <!-- ========================= -->
+                  <!-- INFO -->
+                  <!-- ========================= -->
+                  <div class="col-md-5">
+
+                      <div class="contact-box p-4 shadow rounded h-100 bg-dark text-light">
+
+                          <h4 class="mb-4">
+                              Informações
+                          </h4>
+
+                          <p>
+                              <i class="bi bi-envelope-fill text-primary"></i>
+                              seuemail@gmail.com
+                          </p>
+
+                          <p>
+                              <i class="bi bi-phone-fill text-primary"></i>
+                              (31) 99999-9999
+                          </p>
+
+                          <p>
+                              <i class="bi bi-geo-alt-fill text-primary"></i>
+                              Ribeirão das Neves - MG
+                          </p>
+
+                      </div>
+
+                  </div>
+
+
+                  <!-- ========================= -->
+                  <!-- FORM -->
+                  <!-- ========================= -->
+                  <div class="col-md-7">
+
+                      <div class="p-4 shadow rounded bg-white">
+
+                          <!-- ========================= -->
+                          <!-- PROGRESS -->
+                          <!-- ========================= -->
+                          <div class="progress mb-4" style="height: 8px;">
+
+                              <div
+                                  id="formProgress"
+                                  class="progress-bar progress-bar-striped progress-bar-animated"
+                                  style="width: 0%">
+                              </div>
+
+                          </div>
+
+
+                          <!-- ========================= -->
+                          <!-- FORM -->
+                          <!-- ========================= -->
+                          <form id="contactForm" novalidate>
+
+                              <!-- NAME -->
+                              <div class="mb-3">
+
+                                  <label class="form-label">
+                                      Nome
+                                  </label>
+
+                                  <input
+                                      type="text"
+                                      id="name"
+                                      class="form-control"
+                                      placeholder="Digite seu nome">
+
+                                  <div class="invalid-feedback">
+                                      Informe seu nome.
+                                  </div>
+
+                              </div>
+
+
+                              <!-- EMAIL -->
+                              <div class="mb-3">
+
+                                  <label class="form-label">
+                                      Email
+                                  </label>
+
+                                  <input
+                                      type="email"
+                                      id="email"
+                                      class="form-control"
+                                      placeholder="Digite seu email">
+
+                                  <div class="invalid-feedback">
+                                      Informe um email válido.
+                                  </div>
+
+                              </div>
+
+
+                              <!-- MESSAGE -->
+                              <div class="mb-3">
+
+                                  <label class="form-label">
+                                      Mensagem
+                                  </label>
+
+                                  <textarea
+                                      id="mensagem"
+                                      rows="5"
+                                      class="form-control"
+                                      placeholder="Digite sua mensagem">
+                                  </textarea>
+
+                                  <div class="invalid-feedback">
+                                      A mensagem deve ter pelo menos 10 caracteres.
+                                  </div>
+
+                              </div>
+
+
+                              <!-- BUTTON -->
+                              <button
+                                  type="submit"
+                                  id="submitBtn"
+                                  class="btn btn-primary w-100">
+
+                                  <span class="btn-text">
+                                      Enviar mensagem
+                                  </span>
+
+                                  <span
+                                      id="loader"
+                                      class="spinner-border spinner-border-sm d-none">
+                                  </span>
+
+                              </button>
+
+
+                              <!-- ========================= -->
+                              <!-- ALERT -->
+                              <!-- ========================= -->
+                              <div
+                                  id="formAlert"
+                                  class="alert alert-success alert-dismissible fade show mt-4 d-none"
+                                  role="alert">
+
+                                  <span id="alertMessage"></span>
+
+                                  <button
+                                      type="button"
+                                      class="btn-close"
+                                      data-bs-dismiss="alert"
+                                      aria-label="Close">
+                                  </button>
+
+                              </div>
+
+                          </form>
+
+                      </div>
+
+                  </div>
+
+              </div>
+
+          </div>
+
+      </section>
+
+
+    </main>
+
+
+
+
+    <script src="bootstrap/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/script.js"></script>
+
+
+
+  </body>
+
+</html>
